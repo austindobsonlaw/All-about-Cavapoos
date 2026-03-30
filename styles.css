@@ -145,7 +145,7 @@ h1{
     height: 95vh;
     width: 100vw;
     padding-top: 1px;
-    background: #c4c8c9 url('images/cavapoo.jpg') no-repeat center;
+    background-image: url('images/cavapoo.jpg');
     background-size: cover;
     background-position:top;
     background-attachment: fixed;
